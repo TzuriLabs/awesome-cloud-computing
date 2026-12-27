@@ -11,6 +11,7 @@
 | **Scalr** | Infrastructure as Code management platform focused on governance, policy enforcement, and cost controls. | [Scalr](https://scalr.com) |
 | **env0** | GitOps-oriented Infrastructure as Code automation platform supporting Terraform, Terragrunt, and related workflows. | [env0](https://www.env0.com) |
 | **KubeStellar Console** | Multi-cluster Kubernetes dashboard with real-time observability, AI-powered operations, and unified management across edge and cloud clusters. | [KubeStellar Console](https://github.com/kubestellar/console) |
+| **s3-orchestrator** | Open-source S3 proxy that presents object storage from several providers as one endpoint, placing, replicating and moving objects across them. | [s3-orchestrator](https://s3-orchestrator.munchbox.cc) |
 
 ## Why Multi-cloud?
 
