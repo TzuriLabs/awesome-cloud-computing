@@ -44,6 +44,7 @@
 | **Helm** | Package manager for Kubernetes applications. | [Helm](https://helm.sh) | [Helm Quickstart](https://helm.sh/docs/intro/quickstart) |
 | **Portainer** | Web-based container management interface. | [Portainer](https://www.portainer.io) | [Portainer Docs](https://docs.portainer.io) |
 | **Rancher** | Platform for managing Kubernetes clusters across environments. | [Rancher](https://www.rancher.com) | [Rancher Documentation](https://ranchermanager.docs.rancher.com) |
+| **MOTSELL Compose Check** | Offline Node.js CLI for Docker Compose migration readiness checklists and snapshot comparison. | [MOTSELL Compose Check](https://github.com/motsell/compose-check) | [Compose Check Docs](https://github.com/motsell/compose-check#english) |
 
 ## Container Benefits
 
